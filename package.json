@@ -1,0 +1,15 @@
+{
+  "name": "newshub-no-keys",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "rss-parser": "^3.12.0"
+  }
+}
